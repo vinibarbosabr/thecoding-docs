@@ -1,12 +1,12 @@
 ---
 title: "Resume"
-description: "Resume of Vini Barbosa: Documentation Engineer, Technical Writer, and Developer Education (DevRel) contractor for web3 teams, working in blockchain since 2020. Experience across 0xramp, NEAR, MultiversX, Nano, and Finbold, with education and community work across user and developer ecosystems."
+description: "Resume of Vini Barbosa: Documentation Engineer, Technical Writer, and Developer Education (DevRel) contractor for web3 teams, working in blockchain since 2020. Experience across 0xramp, OpenZcash, NEAR, MultiversX, Nano, and Finbold, including security documentation and Rust security tooling, with education and community work across user and developer ecosystems."
 sidebarTitle: "Resume"
 ---
 
 **Documentation Engineer · Technical Writer · Developer Education (DevRel)**
 
-I turn complex developer and security topics into content people understand, use, and share. I ship documentation, maintain Git repositories, write technical content, educate developers, and build lightweight tools for crypto and blockchain projects. In this industry since 2020, from a journalism and editorial path (reporter to technical editor) to docs-as-code, engineering, and security self-learning. My comms background works well by delivering clear communication, research and fact-checking principles, and working with deadlines.
+I turn complex developer and security topics into content people understand, use, and share. I ship documentation, maintain Git repositories, write technical content, educate developers, document security work, and build lightweight tools for crypto and blockchain projects. In this industry since 2020, from a journalism and editorial path (reporter to technical editor) to docs-as-code, engineering, and security self-learning. My comms background works well by delivering clear communication, research and fact-checking principles, and working with deadlines.
 
 Remote from Brazil, working worldwide. Independent contractor for single jobs or retainer work (15h/week per-project capacity).
 
@@ -21,7 +21,13 @@ Remote from Brazil, working worldwide. Independent contractor for single jobs or
 Links go to the artifact: the repo, the published piece, or the docs site.
 
 **0xramp labs: docs site, SDK, and partner guide**  
-Built and lead [docs.0xramp.app](https://docs.0xramp.app), the documentation for a live non-custodial fiat-to-crypto ramp: site architecture, user guides, fees and limits explainers, FAQ, and integrator docs, maintained docs-as-code ([repo](https://github.com/0xramp-labs/0xramp-docs), Mintlify + MDX, pull requests, deploy on merge). Lead engineering of the [partner SDK](https://github.com/0xramp-labs/0xramp-sdk) (TypeScript) and its [partner guide](https://github.com/0xramp-labs/0xramp-sdk/blob/main/docs/partner-guide.md), plus partnership integration talks with an embedded-wallet team (name withheld pending announcement).
+Built and lead [docs.0xramp.app](https://docs.0xramp.app), the documentation for a live non-custodial fiat-to-crypto ramp: site architecture, user guides, fees and limits explainers, FAQ, and integrator docs, maintained docs-as-code ([repo](https://github.com/0xramp-labs/0xramp-docs), Mintlify + MDX, pull requests, deploy on merge). A [Zcash Community Grants](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/454) award funds this docs and SDK track: approved October 2026, running through February 2027, milestone 1 accepted November 10, 2026. Lead engineering of the [partner SDK](https://github.com/0xramp-labs/0xramp-sdk) (TypeScript) and its [partner guide](https://github.com/0xramp-labs/0xramp-sdk/blob/main/docs/partner-guide.md), including the [v0.0.3 security release](https://github.com/0xramp-labs/0xramp-sdk/releases/tag/v0.0.3), plus integration work with the Zingo Wallet.
+
+**nearsc: NEAR contract security scanner**  
+My own Rust security toolkit for NEAR smart contracts ([repo](https://github.com/vinibarbosabr/nearsc-auditor)), built as my NEAR Hackathon 2026 entry: entry submitted, results pending. The `nearsc` CLI runs 13 deterministic rules (NS001 to NS013) reporting text, JSON, SARIF or HTML; [`nearsc-mcp`](https://crates.io/crates/nearsc-mcp) exposes five read-only tools for coding agents. Also a sourced exploit knowledge base, a `nearsc-skill`, and a GitHub Action that scans the repo on every push. Published on crates.io at v0.1.2 ([nearsc](https://crates.io/crates/nearsc)) with signed release assets.
+
+**OpenZcash: documentation and CI checks**  
+[openzcash.org](https://openzcash.org), a public Zcash Dev Fund transparency portal: one paid documentation sprint inside the September 22 to November 6, 2026 window (final sprint week October 26 to November 1), then ongoing volunteer contributions. Merged work in [Michae2xl/openzcash](https://github.com/Michae2xl/openzcash): documentation methodology ([PR #105](https://github.com/Michae2xl/openzcash/pull/105)), CI checks that run on every pull request ([PR #194](https://github.com/Michae2xl/openzcash/pull/194)), the interactive [Zarvis guide](https://openzcash.org/zarvis/guide) ([PR #195](https://github.com/Michae2xl/openzcash/pull/195)), and Crosslink source verification with a v16 refresh ([PR #206](https://github.com/Michae2xl/openzcash/pull/206)). Open-source readiness: CSV formula-injection hardening, a `SECURITY.md` with scope and safe-harbor language, pinned CI SHAs, Dependabot, issue and pull request templates, `CODEOWNERS`, and a Code of Conduct. The [OpenZcash Treasury](https://openzcash.org/openzcash-treasury) published a public memo (November 19, 2026) naming the Zarvis guide, the pull request checks, and the Crosslink source verification.
 
 **MultiversX: developer education in Brazil**  
 Designed and ran a three-month education pilot: the [first MultiversX meetup in Brazil](https://x.com/vinibarbosabr/status/1906355854477050218), a Portuguese newsletter, a community Telegram group, and mentoring for 12+ developers inside NearX School's MultiversX Dojo. Public acknowledgment from MultiversX CEO Beniamin Mincu in the [tenure recap](https://x.com/vinibarbosabr/status/1946250101422170250).
@@ -49,15 +55,16 @@ Public repo: [thecoding-docs](https://github.com/vinibarbosabr/thecoding-docs). 
 ## Experience
 
 ### Co-builder, docs and partner SDK lead at 0xramp labs
-**2026 – present** · within thecoding capacity (15h/week)
+**October 2026 – present** · within thecoding capacity (15h/week)
 
-0xramp is a non-custodial fiat-to-crypto ramp, live in production. I lead documentation and the partner SDK, alongside the lead developer who owns the app.
+0xramp is a non-custodial fiat-to-crypto ramp, live in production. I lead documentation and the partner SDK, alongside the lead developer who owns the app. A [Zcash Community Grants](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/454) award funds this docs and SDK track: approved October 2026, running through February 2027.
 
 - Lead [docs.0xramp.app](https://docs.0xramp.app) end to end: site architecture, user guides, fees and limits explainers, FAQ, and integrator documentation, maintained docs-as-code ([repo](https://github.com/0xramp-labs/0xramp-docs), Mintlify + MDX, pull requests, deploy on merge)
-- Lead engineering of the [partner SDK](https://github.com/0xramp-labs/0xramp-sdk) (TypeScript, v0): session client, WebView bridge with origin pinning, integer money math, golden-fixture conformance tests, a sandbox pane, and React Native and Electron examples
+- Lead engineering of the [partner SDK](https://github.com/0xramp-labs/0xramp-sdk) (TypeScript): session client, WebView bridge with origin pinning, integer money math, golden-fixture conformance tests, a sandbox pane, and React Native and Electron examples; [v0.0.3 security release](https://github.com/0xramp-labs/0xramp-sdk/releases/tag/v0.0.3) cut October 22, 2026, and release CI verifying tags
 - Author the SDK's engineering documentation: `SPEC.md`, `DESIGN.md`, and the [partner guide](https://github.com/0xramp-labs/0xramp-sdk/blob/main/docs/partner-guide.md)
 - Define the documentation method for the product repo, including architecture decision records; contribute product and UX commits (FAQ, error messages)
-- Lead partnership integration talks with an embedded-wallet team (name withheld pending announcement)
+- Milestone 1 of the grant shipped and was accepted November 10, 2026: risk disclosures before the confirm step on BUY, SELL, SWAP and PAY; the public [metrics page](https://0xramp.app/data) with its [reproducible methodology](https://docs.0xramp.app/metrics-methodology); the [corridor status page](https://0xramp.app/status); and the first monthly report on the Zcash Community Forum
+- Integration work with the Zingo Wallet
 
 ### Founder at thecoding
 **March 2026 – present**
@@ -66,6 +73,13 @@ Independent contractor for web3 teams. Documentation engineering and developer e
 
 - Documentation engineering: health checks, focused section rebuilds, ongoing part-time docs ownership, all docs-as-code
 - Developer education: tutorials, research articles, workshops, onboarding paths
+
+### Security documentation consultant at a HIPAA-compliant DeSci DAO
+**October 2026 – present** · part-time, via thecoding (client name withheld)
+
+- Security consultant focused on documentation: asset inventory, threat modeling, threat and risk documentation, security recommendations for findings, patches and mitigations
+- Infosec frameworks: governance documents, security policies, incident response procedures
+- Active retainer; findings and deliverable contents stay confidential
 
 ### Independent technical writer, docs contributor and DevRel
 **2020 – February 2026** · freelance, overlapping with staff roles
@@ -108,11 +122,14 @@ Independent contractor for web3 teams. Documentation engineering and developer e
 **Documentation and writing**  
 Docs-as-code · Git and GitHub pull requests · Markdown / MDX · Mintlify · mdBook · information architecture · API and SDK documentation · developer onboarding · style guides
 
+**Security documentation**  
+Threat modeling · asset inventory · risk documentation · security recommendations · security policies · incident response procedures
+
 **Engineering**  
-TypeScript · Rust · Python · Solidity (EVM) · Foundry · Linux (Arch) · Neovim (LazyVim, daily driver)
+TypeScript · Rust (CLI and security tooling) · Python · Solidity (EVM) · Foundry · Linux (Arch) · Neovim (LazyVim, daily driver) · MCP servers
 
 **Ecosystems and research**  
-NEAR (advanced) · MultiversX · Zcash (Orchard and GroveDB research) · Nano · security and postmortem writing · validator operations
+NEAR (advanced) · MultiversX · Zcash (Orchard and GroveDB research, OpenZcash Dev Fund transparency) · Nano · security and postmortem writing · validator operations
 
 **Developer education**  
 Workshops and talks · mentoring · tutorials and learning series · community education
