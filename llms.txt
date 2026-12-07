@@ -9,7 +9,7 @@ Independent contractor services by Vini B | thecoding for web3 teams: Documentat
 - [Home](https://thecoding.dev/): Overview of Documentation Engineering and Developer Education, with the recommended first step.
 - [Quickstart](https://thecoding.dev/quickstart): How to choose an entry point, send a short brief, and review a statement of work.
 - [Pricing](https://thecoding.dev/pricing): Fixed-price packages for documentation and developer education, including entry points at $350.
-- [Documentation Engineering](https://thecoding.dev/documentation): Docs-as-code services: health checks, focused rebuilds, and ongoing documentation ownership.
+- [Documentation Engineering](https://thecoding.dev/documentation): Docs-as-code services: health checks, focused rebuilds, security documentation, and ongoing documentation ownership.
 - [Developer Education](https://thecoding.dev/developer-education): Tutorials, technical content, learning series, workshops, onboarding paths, and education-shaped DevRel.
 - [Work](https://thecoding.dev/work): Selected case cards with context, scope, shipped work, limitations, and outcomes.
 - [Recommendations & Endorsements](https://thecoding.dev/endorsements): Client and collaborator feedback linked to artifacts.
