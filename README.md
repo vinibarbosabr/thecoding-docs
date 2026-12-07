@@ -13,7 +13,7 @@
 
 Two service lanes:
 
-- **Documentation Engineering**: docs audits, focused rebuilds, and ongoing docs ownership, delivered docs-as-code.
+- **Documentation Engineering**: docs audits, focused rebuilds, security documentation (threat models and risk registers), and ongoing docs ownership, delivered docs-as-code.
 - **Developer Education**: tutorials, technical articles, learning series, workshops, onboarding paths, and education-shaped DevRel. Sponsored Technical Content is a delivery model under this lane.
 
 The entry point is a [$350 Paid Discovery](https://thecoding.dev/pricing): small, reversible, and it ends with a concrete plan. The primary action is [sending a brief](https://thecoding.dev/contact) or [booking a 20-minute briefing](https://cal.com/vinib).
@@ -25,7 +25,7 @@ The entry point is a [$350 Paid Discovery](https://thecoding.dev/pricing): small
 | [Home](https://thecoding.dev/) | Overview of both lanes and the recommended first step |
 | [Quickstart](https://thecoding.dev/quickstart) | How to choose an entry point, send a brief, and review a statement of work |
 | [Pricing](https://thecoding.dev/pricing) | Fixed-price packages, entry points at $350 |
-| [Documentation Engineering](https://thecoding.dev/documentation) | Docs-as-code services: health checks, focused rebuilds, ongoing ownership |
+| [Documentation Engineering](https://thecoding.dev/documentation) | Docs-as-code services: health checks, focused rebuilds, security documentation, ongoing ownership |
 | [Developer Education](https://thecoding.dev/developer-education) | Tutorials, technical content, learning series, workshops, onboarding paths |
 | [Work](https://thecoding.dev/work) | Selected case cards with context, scope, and honest limitations |
 | [Recommendations & Endorsements](https://thecoding.dev/endorsements) | Client and collaborator feedback linked to artifacts |
